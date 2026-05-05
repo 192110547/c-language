@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the values: ");
+    do{
+        scanf("%d",&n);
+        printf("given value is:");
+        printf("%d\n",n);
+        
+        if(7%n==0){
+            break;
+        }
+    }while(1);
+    printf("you entered 7 divisible");
+    return 0;
+}
